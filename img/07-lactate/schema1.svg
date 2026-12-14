@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 840" font-family="DejaVu Sans, sans-serif">
+<defs><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffb454"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7fc4ff"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3fb27f"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff8f8f"/></marker><marker id="ay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b98a9"/></marker><marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8eef5"/></marker></defs>
+<rect x="0" y="0" width="1000" height="840" fill="#0f141b"/>
+<text x="500" y="60" font-size="38" fill="#e8eef5" text-anchor="middle" font-weight="bold" >La navette du lactate</text>
+<text x="500" y="100" font-size="24" fill="#8b98a9" text-anchor="middle" >Le lactate n'est pas jeté : il change de cellule</text>
+<rect x="30" y="140" width="320" height="560" rx="16" fill="#18202b" stroke="#ffb454" stroke-width="2"/>
+<text x="190" y="185" font-size="28" fill="#ffb454" text-anchor="middle" font-weight="bold" >Fibre rapide</text>
+<text x="190" y="218" font-size="22" fill="#8b98a9" text-anchor="middle" >(côte, relance)</text>
+<text x="190" y="265" font-size="26" fill="#e8eef5" text-anchor="middle" >glucose</text>
+<line x1="190" y1="275" x2="190" y2="301" stroke="#8b98a9" stroke-width="4" marker-end="url(#ay)"/>
+<text x="190" y="325" font-size="26" fill="#e8eef5" text-anchor="middle" >pyruvate</text>
+<line x1="190" y1="335" x2="190" y2="361" stroke="#8b98a9" stroke-width="4" marker-end="url(#ay)"/>
+<text x="190" y="385" font-size="26" fill="#ffb454" text-anchor="middle" font-weight="bold" >lactate</text>
+<rect x="270" y="405" width="110" height="60" rx="8" fill="#ffb454"/>
+<text x="325" y="444" font-size="24" fill="#0f141b" text-anchor="middle" font-weight="bold" >MCT4</text>
+<text x="150" y="432" font-size="22" fill="#e8eef5" text-anchor="middle" >porte de</text>
+<text x="150" y="462" font-size="22" fill="#e8eef5" text-anchor="middle" >sortie →</text>
+<text x="190" y="560" font-size="22" fill="#8b98a9" text-anchor="middle" >Le lactate sort</text>
+<text x="190" y="590" font-size="22" fill="#8b98a9" text-anchor="middle" >avec un ion acide (H+) :</text>
+<text x="190" y="620" font-size="22" fill="#8b98a9" text-anchor="middle" >la fibre qui force</text>
+<text x="190" y="650" font-size="22" fill="#8b98a9" text-anchor="middle" >s'acidifie moins</text>
+<rect x="420" y="140" width="160" height="560" rx="16" fill="#241a20" stroke="#ff8f8f" stroke-width="2"/>
+<text x="500" y="185" font-size="28" fill="#ff8f8f" text-anchor="middle" font-weight="bold" >SANG</text>
+<text x="500" y="218" font-size="22" fill="#8b98a9" text-anchor="middle" >(capillaires)</text>
+<line x1="382" y1="435" x2="470" y2="435" stroke="#ffb454" stroke-width="6" marker-end="url(#ao)"/>
+<text x="500" y="330" font-size="24" fill="#ffb454" text-anchor="middle" font-weight="bold" >lactate</text>
+<text x="500" y="360" font-size="24" fill="#ffb454" text-anchor="middle" >+ H+</text>
+<line x1="500" y1="375" x2="500" y2="540" stroke="#ffb454" stroke-width="4" marker-end="url(#ao)" stroke-dasharray="8,6"/>
+<text x="500" y="640" font-size="24" fill="#3fb27f" text-anchor="middle" font-weight="bold" >glucose</text>
+<rect x="650" y="140" width="320" height="170" rx="16" fill="#18202b" stroke="#7fc4ff" stroke-width="2"/>
+<text x="810" y="180" font-size="26" fill="#7fc4ff" text-anchor="middle" font-weight="bold" >Fibre lente</text>
+<text x="810" y="218" font-size="22" fill="#e8eef5" text-anchor="middle" >MCT1 = porte d'entrée</text>
+<text x="810" y="248" font-size="22" fill="#e8eef5" text-anchor="middle" >lactate → pyruvate</text>
+<text x="810" y="278" font-size="22" fill="#e8eef5" text-anchor="middle" >+ O2 → ATP</text>
+<rect x="650" y="335" width="320" height="170" rx="16" fill="#18202b" stroke="#7fc4ff" stroke-width="2"/>
+<text x="810" y="375" font-size="26" fill="#7fc4ff" text-anchor="middle" font-weight="bold" >Cœur</text>
+<text x="810" y="413" font-size="22" fill="#e8eef5" text-anchor="middle" >MCT1</text>
+<text x="810" y="443" font-size="22" fill="#e8eef5" text-anchor="middle" >le lactate est un de</text>
+<text x="810" y="473" font-size="22" fill="#e8eef5" text-anchor="middle" >ses carburants favoris</text>
+<rect x="650" y="530" width="320" height="170" rx="16" fill="#18202b" stroke="#3fb27f" stroke-width="2"/>
+<text x="810" y="570" font-size="26" fill="#3fb27f" text-anchor="middle" font-weight="bold" >Foie</text>
+<text x="810" y="608" font-size="22" fill="#e8eef5" text-anchor="middle" >lactate → glucose</text>
+<text x="810" y="638" font-size="22" fill="#e8eef5" text-anchor="middle" >(cycle de Cori)</text>
+<text x="810" y="668" font-size="22" fill="#e8eef5" text-anchor="middle" >renvoyé dans le sang</text>
+<line x1="582" y1="225" x2="645" y2="225" stroke="#7fc4ff" stroke-width="6" marker-end="url(#ab)"/>
+<line x1="582" y1="420" x2="645" y2="420" stroke="#7fc4ff" stroke-width="6" marker-end="url(#ab)"/>
+<line x1="582" y1="590" x2="645" y2="590" stroke="#7fc4ff" stroke-width="6" marker-end="url(#ab)"/>
+<line x1="648" y1="665" x2="552" y2="665" stroke="#3fb27f" stroke-width="6" marker-end="url(#ag)"/>
+<rect x="30" y="725" width="940" height="95" rx="14" fill="#18202b" stroke="#ffb454" stroke-width="2"/>
+<text x="500" y="763" font-size="24" fill="#e8eef5" text-anchor="middle" font-weight="bold" >Plus il y a de portes MCT1, de mitochondries et de capillaires,</text>
+<text x="500" y="798" font-size="24" fill="#ffb454" text-anchor="middle" font-weight="bold" >plus vite le lactate est recyclé : ton seuil recule.</text>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 880" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b98a9"/>
+    </marker>
+    <marker id="aro" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffb454"/>
+    </marker>
+    <marker id="arb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7fc4ff"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="880" fill="#0f141b"/>
+  <text x="500" y="56" text-anchor="middle" font-size="36" font-weight="bold" fill="#e8eef5">Descente : du freinage aux courbatures</text>
+
+  <!-- Carte montée -->
+  <rect x="40" y="90" width="445" height="270" rx="16" fill="#18202b" stroke="#2b3a50" stroke-width="2"/>
+  <text x="262" y="132" text-anchor="middle" font-size="28" font-weight="bold" fill="#7fc4ff">Montée : concentrique</text>
+  <rect x="120" y="165" width="285" height="56" rx="28" fill="#7fc4ff" fill-opacity="0.25" stroke="#7fc4ff" stroke-width="2"/>
+  <text x="262" y="202" text-anchor="middle" font-size="22" fill="#e8eef5">quadriceps</text>
+  <line x1="80" y1="193" x2="114" y2="193" stroke="#7fc4ff" stroke-width="4" marker-end="url(#arb)"/>
+  <line x1="445" y1="193" x2="411" y2="193" stroke="#7fc4ff" stroke-width="4" marker-end="url(#arb)"/>
+  <text x="262" y="262" text-anchor="middle" font-size="22" fill="#e8eef5">le muscle se raccourcit</text>
+  <text x="262" y="296" text-anchor="middle" font-size="22" fill="#8b98a9">beaucoup de fibres recrutées</text>
+  <text x="262" y="330" text-anchor="middle" font-size="22" fill="#8b98a9">coûteux en énergie (cardio)</text>
+
+  <!-- Carte descente -->
+  <rect x="515" y="90" width="445" height="270" rx="16" fill="#18202b" stroke="#ffb454" stroke-width="2"/>
+  <text x="737" y="132" text-anchor="middle" font-size="28" font-weight="bold" fill="#ffb454">Descente : excentrique</text>
+  <rect x="610" y="165" width="255" height="56" rx="28" fill="#ffb454" fill-opacity="0.25" stroke="#ffb454" stroke-width="2"/>
+  <text x="737" y="202" text-anchor="middle" font-size="22" fill="#e8eef5">quadriceps</text>
+  <line x1="604" y1="193" x2="550" y2="193" stroke="#ffb454" stroke-width="4" marker-end="url(#aro)"/>
+  <line x1="871" y1="193" x2="925" y2="193" stroke="#ffb454" stroke-width="4" marker-end="url(#aro)"/>
+  <text x="737" y="262" text-anchor="middle" font-size="22" fill="#e8eef5">il s'allonge en freinant</text>
+  <text x="737" y="296" text-anchor="middle" font-size="22" fill="#ff8f8f">moins de fibres, plus de charge</text>
+  <text x="737" y="330" text-anchor="middle" font-size="22" fill="#8b98a9">économe : la FC baisse</text>
+
+  <!-- Chaîne de sarcomères -->
+  <text x="500" y="408" text-anchor="middle" font-size="24" fill="#e8eef5">Dans la fibre : une chaîne de sarcomères étirée sous tension</text>
+  <g stroke="#3fb27f" stroke-width="3" fill="#3fb27f" fill-opacity="0.18">
+    <rect x="150" y="430" width="90" height="44" rx="6"/>
+    <rect x="250" y="430" width="90" height="44" rx="6"/>
+    <rect x="350" y="430" width="90" height="44" rx="6"/>
+    <rect x="610" y="430" width="90" height="44" rx="6"/>
+    <rect x="710" y="430" width="90" height="44" rx="6"/>
+  </g>
+  <rect x="450" y="430" width="150" height="44" rx="6" fill="#ff8f8f" fill-opacity="0.25" stroke="#ff8f8f" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="525" y="460" text-anchor="middle" font-size="22" font-weight="bold" fill="#ff8f8f">cède</text>
+  <line x1="140" y1="452" x2="100" y2="452" stroke="#8b98a9" stroke-width="3" marker-end="url(#ar)"/>
+  <line x1="810" y1="452" x2="850" y2="452" stroke="#8b98a9" stroke-width="3" marker-end="url(#ar)"/>
+  <text x="500" y="506" text-anchor="middle" font-size="22" fill="#8b98a9">les maillons les plus faibles s'allongent trop : micro-lésion</text>
+
+  <!-- Frise temporelle -->
+  <line x1="60" y1="560" x2="940" y2="560" stroke="#8b98a9" stroke-width="3" marker-end="url(#ar)"/>
+  <circle cx="142" cy="560" r="10" fill="#ffb454"/>
+  <circle cx="357" cy="560" r="10" fill="#ffb454"/>
+  <circle cx="607" cy="560" r="10" fill="#ff8f8f"/>
+  <circle cx="857" cy="560" r="10" fill="#3fb27f"/>
+
+  <rect x="40" y="585" width="205" height="190" rx="14" fill="#18202b" stroke="#2b3a50" stroke-width="2"/>
+  <text x="142" y="622" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffb454">1. Pendant</text>
+  <text x="142" y="658" text-anchor="middle" font-size="22" fill="#e8eef5">micro-lésions</text>
+  <text x="142" y="690" text-anchor="middle" font-size="22" fill="#e8eef5">perte de force</text>
+  <text x="142" y="722" text-anchor="middle" font-size="22" fill="#e8eef5">immédiate</text>
+  <text x="142" y="756" text-anchor="middle" font-size="22" fill="#8b98a9">pas de douleur</text>
+
+  <rect x="255" y="585" width="205" height="190" rx="14" fill="#18202b" stroke="#2b3a50" stroke-width="2"/>
+  <text x="357" y="622" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffb454">2. 0 à 12 h</text>
+  <text x="357" y="658" text-anchor="middle" font-size="22" fill="#e8eef5">le calcium entre,</text>
+  <text x="357" y="690" text-anchor="middle" font-size="22" fill="#e8eef5">le chantier</text>
+  <text x="357" y="722" text-anchor="middle" font-size="22" fill="#e8eef5">de réparation</text>
+  <text x="357" y="756" text-anchor="middle" font-size="22" fill="#e8eef5">démarre</text>
+
+  <rect x="470" y="585" width="275" height="190" rx="14" fill="#18202b" stroke="#ff8f8f" stroke-width="2"/>
+  <text x="607" y="622" text-anchor="middle" font-size="24" font-weight="bold" fill="#ff8f8f">3. 24 à 72 h</text>
+  <text x="607" y="658" text-anchor="middle" font-size="22" fill="#e8eef5">inflammation,</text>
+  <text x="607" y="690" text-anchor="middle" font-size="22" fill="#e8eef5">nerfs sensibilisés :</text>
+  <text x="607" y="722" text-anchor="middle" font-size="22" font-weight="bold" fill="#ff8f8f">pic des courbatures</text>
+  <text x="607" y="756" text-anchor="middle" font-size="22" fill="#8b98a9">(pas l'acide lactique)</text>
+
+  <rect x="755" y="585" width="205" height="190" rx="14" fill="#18202b" stroke="#3fb27f" stroke-width="2"/>
+  <text x="857" y="622" text-anchor="middle" font-size="23" font-weight="bold" fill="#3fb27f">4. 3 à 7 jours</text>
+  <text x="857" y="658" text-anchor="middle" font-size="22" fill="#e8eef5">réparation</text>
+  <text x="857" y="690" text-anchor="middle" font-size="22" fill="#e8eef5">+ adaptation :</text>
+  <text x="857" y="722" text-anchor="middle" font-size="22" fill="#3fb27f">muscle protégé</text>
+  <text x="857" y="756" text-anchor="middle" font-size="22" fill="#3fb27f">pour la suite</text>
+
+  <text x="500" y="830" text-anchor="middle" font-size="24" font-weight="bold" fill="#e8eef5">La force se perd pendant la descente ;</text>
+  <text x="500" y="862" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffb454">la douleur n'arrive que 1 à 3 jours plus tard.</text>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b98a9"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="900" fill="#0f141b"/>
+  <text x="500" y="56" text-anchor="middle" font-size="36" font-weight="bold" fill="#e8eef5">L'effet de la séance répétée</text>
+
+  <!-- Graphe -->
+  <rect x="40" y="85" width="920" height="420" rx="16" fill="#18202b" stroke="#2b3a50" stroke-width="2"/>
+  <text x="70" y="125" font-size="22" fill="#8b98a9">Courbatures et perte de force après la même descente</text>
+  <!-- axes -->
+  <line x1="130" y1="440" x2="130" y2="150" stroke="#8b98a9" stroke-width="3" marker-end="url(#ar)"/>
+  <line x1="130" y1="440" x2="920" y2="440" stroke="#8b98a9" stroke-width="3" marker-end="url(#ar)"/>
+  <text x="95" y="300" text-anchor="middle" font-size="22" fill="#8b98a9" transform="rotate(-90 95 300)">dégâts</text>
+  <g font-size="22" fill="#8b98a9" text-anchor="middle">
+    <text x="130" y="474">0</text>
+    <text x="250" y="474">1 j</text>
+    <text x="370" y="474">2 j</text>
+    <text x="490" y="474">3 j</text>
+    <text x="610" y="474">4 j</text>
+    <text x="730" y="474">5 j</text>
+    <text x="850" y="474">6 j</text>
+  </g>
+  <!-- zone pic -->
+  <rect x="250" y="150" width="240" height="290" fill="#ff8f8f" fill-opacity="0.08"/>
+  <text x="370" y="172" text-anchor="middle" font-size="20" fill="#ff8f8f">pic 24-72 h</text>
+  <!-- courbe séance 1 -->
+  <path d="M130,430 C200,400 240,230 330,205 C400,190 450,250 520,320 C600,390 700,420 900,432" fill="none" stroke="#ffb454" stroke-width="5"/>
+  <!-- courbe séance 2 -->
+  <path d="M130,432 C200,420 250,365 320,358 C400,352 450,392 530,414 C620,430 720,435 900,437" fill="none" stroke="#7fc4ff" stroke-width="5"/>
+  <!-- légende -->
+  <line x1="600" y1="230" x2="650" y2="230" stroke="#ffb454" stroke-width="5"/>
+  <text x="662" y="238" font-size="22" fill="#e8eef5">1re descente</text>
+  <line x1="600" y1="275" x2="650" y2="275" stroke="#7fc4ff" stroke-width="5"/>
+  <text x="662" y="283" font-size="22" fill="#e8eef5">même descente,</text>
+  <text x="662" y="311" font-size="22" fill="#e8eef5">1 à 6 semaines après</text>
+
+  <!-- Frise dosage -->
+  <rect x="40" y="530" width="920" height="270" rx="16" fill="#18202b" stroke="#2b3a50" stroke-width="2"/>
+  <text x="70" y="570" font-size="24" font-weight="bold" fill="#e8eef5">Tes doses de descente jusqu'à la Galinette</text>
+  <line x1="90" y1="650" x2="920" y2="650" stroke="#8b98a9" stroke-width="3" marker-end="url(#ar)"/>
+  <g font-size="22" text-anchor="middle">
+    <circle cx="120" cy="650" r="13" fill="#8b98a9"/>
+    <text x="120" y="620" fill="#e8eef5">25/11</text>
+    <text x="120" y="690" fill="#8b98a9">Annecy</text>
+    <text x="120" y="718" fill="#8b98a9">951 D+</text>
+
+    <circle cx="245" cy="650" r="13" fill="#8b98a9"/>
+    <text x="245" y="620" fill="#e8eef5">06/12</text>
+    <text x="245" y="690" fill="#8b98a9">trail</text>
+    <text x="245" y="718" fill="#8b98a9">1 329 D+</text>
+
+    <circle cx="375" cy="650" r="13" fill="#ffb454"/>
+    <text x="375" y="620" fill="#e8eef5">16/12</text>
+    <text x="375" y="690" fill="#ffb454">Parmelan</text>
+    <text x="375" y="718" fill="#ffb454">descente</text>
+
+    <circle cx="510" cy="650" r="13" fill="#ffb454"/>
+    <text x="510" y="620" fill="#e8eef5">29/12</text>
+    <text x="510" y="690" fill="#ffb454">casse-</text>
+    <text x="510" y="718" fill="#ffb454">fibres</text>
+
+    <circle cx="650" cy="650" r="13" fill="#ffb454"/>
+    <text x="650" y="620" fill="#e8eef5">10/01</text>
+    <text x="650" y="690" fill="#ffb454">simulation</text>
+    <text x="650" y="718" fill="#ffb454">1 500 D+</text>
+
+    <circle cx="860" cy="650" r="16" fill="#3fb27f"/>
+    <text x="860" y="620" fill="#e8eef5">31/01</text>
+    <text x="860" y="690" font-weight="bold" fill="#3fb27f">Galinette</text>
+    <text x="860" y="718" fill="#3fb27f">cuisses prêtes</text>
+  </g>
+  <line x1="660" y1="760" x2="850" y2="760" stroke="#3fb27f" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="755" y="788" text-anchor="middle" font-size="22" fill="#3fb27f">3 semaines : réparer</text>
+  <text x="320" y="770" text-anchor="middle" font-size="22" fill="#8b98a9">une dose toutes les 1 à 2 semaines</text>
+
+  <text x="500" y="846" text-anchor="middle" font-size="24" font-weight="bold" fill="#e8eef5">Moins de courbatures pour la même descente :</text>
+  <text x="500" y="878" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffb454">c'est la preuve que la protection est installée.</text>
+</svg>

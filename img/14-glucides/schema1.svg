@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 880" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e8eef5"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="880" fill="#0f141b"/>
+  <text x="500" y="62" text-anchor="middle" font-size="36" font-weight="bold" fill="#e8eef5">Intestin : deux portes pour le sucre</text>
+
+  <!-- Carte A -->
+  <rect x="30" y="100" width="455" height="470" rx="16" fill="#18202b" stroke="#2b3a50" stroke-width="2"/>
+  <text x="257" y="145" text-anchor="middle" font-size="28" font-weight="bold" fill="#ffb454">A. Glucose seul</text>
+  <rect x="60" y="170" width="395" height="95" rx="10" fill="#22303f"/>
+  <text x="75" y="198" font-size="22" fill="#8b98a9">Intestin</text>
+  <g fill="#7fc4ff">
+    <circle cx="90" cy="235" r="9"/><circle cx="125" cy="245" r="9"/><circle cx="160" cy="228" r="9"/>
+    <circle cx="195" cy="248" r="9"/><circle cx="230" cy="232" r="9"/><circle cx="265" cy="246" r="9"/>
+    <circle cx="300" cy="230" r="9"/><circle cx="335" cy="247" r="9"/><circle cx="370" cy="233" r="9"/>
+    <circle cx="405" cy="246" r="9"/><circle cx="430" cy="226" r="9"/><circle cx="215" cy="205" r="9"/>
+    <circle cx="250" cy="210" r="9"/><circle cx="285" cy="203" r="9"/>
+  </g>
+  <rect x="60" y="280" width="395" height="44" fill="#2b3a50"/>
+  <rect x="205" y="280" width="105" height="44" rx="6" fill="#7fc4ff"/>
+  <text x="257" y="310" text-anchor="middle" font-size="22" font-weight="bold" fill="#0f141b">SGLT1</text>
+  <text x="385" y="310" text-anchor="middle" font-size="22" font-weight="bold" fill="#ff8f8f">bouchon</text>
+  <line x1="257" y1="326" x2="257" y2="382" stroke="#e8eef5" stroke-width="4" marker-end="url(#fl)"/>
+  <rect x="60" y="388" width="395" height="50" rx="10" fill="#3a1f24" stroke="#ff8f8f" stroke-width="2"/>
+  <text x="257" y="421" text-anchor="middle" font-size="22" fill="#e8eef5">Sang</text>
+  <text x="257" y="488" text-anchor="middle" font-size="34" font-weight="bold" fill="#ffb454">max ~60 g/h</text>
+  <text x="257" y="524" text-anchor="middle" font-size="22" fill="#8b98a9">Le surplus reste dans</text>
+  <text x="257" y="552" text-anchor="middle" font-size="22" fill="#8b98a9">l'intestin : ventre en vrac</text>
+
+  <!-- Carte B -->
+  <rect x="515" y="100" width="455" height="470" rx="16" fill="#18202b" stroke="#2b3a50" stroke-width="2"/>
+  <text x="742" y="145" text-anchor="middle" font-size="28" font-weight="bold" fill="#3fb27f">B. Glucose + fructose</text>
+  <rect x="545" y="170" width="395" height="95" rx="10" fill="#22303f"/>
+  <text x="560" y="198" font-size="22" fill="#8b98a9">Intestin</text>
+  <g fill="#7fc4ff">
+    <circle cx="575" cy="235" r="9"/><circle cx="645" cy="245" r="9"/><circle cx="715" cy="230" r="9"/>
+    <circle cx="785" cy="247" r="9"/><circle cx="855" cy="232" r="9"/><circle cx="700" cy="205" r="9"/>
+    <circle cx="910" cy="244" r="9"/>
+  </g>
+  <g fill="#ffb454">
+    <circle cx="610" cy="228" r="9"/><circle cx="680" cy="250" r="9"/><circle cx="750" cy="226" r="9"/>
+    <circle cx="820" cy="250" r="9"/><circle cx="890" cy="222" r="9"/><circle cx="770" cy="203" r="9"/>
+  </g>
+  <rect x="545" y="280" width="395" height="44" fill="#2b3a50"/>
+  <rect x="570" y="280" width="120" height="44" rx="6" fill="#7fc4ff"/>
+  <text x="630" y="310" text-anchor="middle" font-size="22" font-weight="bold" fill="#0f141b">SGLT1</text>
+  <rect x="795" y="280" width="120" height="44" rx="6" fill="#ffb454"/>
+  <text x="855" y="310" text-anchor="middle" font-size="22" font-weight="bold" fill="#0f141b">GLUT5</text>
+  <line x1="630" y1="326" x2="630" y2="382" stroke="#e8eef5" stroke-width="4" marker-end="url(#fl)"/>
+  <line x1="855" y1="326" x2="855" y2="382" stroke="#e8eef5" stroke-width="4" marker-end="url(#fl)"/>
+  <rect x="545" y="388" width="395" height="50" rx="10" fill="#3a1f24" stroke="#ff8f8f" stroke-width="2"/>
+  <text x="742" y="421" text-anchor="middle" font-size="22" fill="#e8eef5">Sang</text>
+  <text x="742" y="488" text-anchor="middle" font-size="34" font-weight="bold" fill="#3fb27f">jusqu'à ~90 g/h</text>
+  <text x="742" y="524" text-anchor="middle" font-size="22" fill="#8b98a9">Deux portes ouvertes,</text>
+  <text x="742" y="552" text-anchor="middle" font-size="22" fill="#8b98a9">moins de troubles digestifs</text>
+
+  <!-- Légende -->
+  <circle cx="200" cy="603" r="10" fill="#7fc4ff"/>
+  <text x="220" y="611" font-size="22" fill="#e8eef5">glucose / maltodextrine</text>
+  <circle cx="600" cy="603" r="10" fill="#ffb454"/>
+  <text x="620" y="611" font-size="22" fill="#e8eef5">fructose</text>
+
+  <!-- Flux -->
+  <rect x="30" y="640" width="280" height="100" rx="14" fill="#18202b" stroke="#7fc4ff" stroke-width="2"/>
+  <text x="170" y="682" text-anchor="middle" font-size="24" font-weight="bold" fill="#7fc4ff">1. Intestin</text>
+  <text x="170" y="716" text-anchor="middle" font-size="22" fill="#e8eef5">2 portes d'entrée</text>
+  <line x1="312" y1="690" x2="352" y2="690" stroke="#e8eef5" stroke-width="4" marker-end="url(#fl)"/>
+  <rect x="360" y="640" width="280" height="100" rx="14" fill="#18202b" stroke="#ffb454" stroke-width="2"/>
+  <text x="500" y="682" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffb454">2. Foie</text>
+  <text x="500" y="716" text-anchor="middle" font-size="22" fill="#e8eef5">convertit le fructose</text>
+  <line x1="642" y1="690" x2="682" y2="690" stroke="#e8eef5" stroke-width="4" marker-end="url(#fl)"/>
+  <rect x="690" y="640" width="280" height="100" rx="14" fill="#18202b" stroke="#3fb27f" stroke-width="2"/>
+  <text x="830" y="682" text-anchor="middle" font-size="24" font-weight="bold" fill="#3fb27f">3. Muscles</text>
+  <text x="830" y="716" text-anchor="middle" font-size="22" fill="#e8eef5">glycogène épargné</text>
+
+  <text x="500" y="800" text-anchor="middle" font-size="26" font-weight="bold" fill="#e8eef5">Deux sucres = deux portes = plus de carburant</text>
+  <text x="500" y="838" text-anchor="middle" font-size="24" fill="#ffb454">et un ventre qui suit, si tu l'as entraîné.</text>
+</svg>
