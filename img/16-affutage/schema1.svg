@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" font-family="DejaVu Sans, sans-serif">
+  <rect x="0" y="0" width="1000" height="800" fill="#0f141b"/>
+  <text x="500" y="58" text-anchor="middle" font-size="36" font-weight="bold" fill="#e8eef5">Forme, fatigue et performance</text>
+  <text x="500" y="98" text-anchor="middle" font-size="22" fill="#8b98a9">Ce qui se passe quand tu baisses le volume avant la course</text>
+
+  <!-- carte du graphe -->
+  <rect x="30" y="125" width="940" height="510" rx="16" fill="#18202b" stroke="#2b3a50" stroke-width="2"/>
+
+  <!-- zone affûtage -->
+  <rect x="650" y="145" width="250" height="395" fill="#3fb27f" fill-opacity="0.12"/>
+  <text x="775" y="178" text-anchor="middle" font-size="24" font-weight="bold" fill="#3fb27f">AFFÛTAGE</text>
+  <text x="775" y="208" text-anchor="middle" font-size="22" fill="#e8eef5">volume -40 à -60 %</text>
+  <text x="775" y="236" text-anchor="middle" font-size="22" fill="#e8eef5">intensité gardée</text>
+
+  <!-- axes -->
+  <line x1="110" y1="540" x2="920" y2="540" stroke="#8b98a9" stroke-width="3"/>
+  <line x1="110" y1="540" x2="110" y2="150" stroke="#8b98a9" stroke-width="3"/>
+  <polygon points="930,540 914,532 914,548" fill="#8b98a9"/>
+  <polygon points="110,140 102,156 118,156" fill="#8b98a9"/>
+  <text x="70" y="350" text-anchor="middle" font-size="22" fill="#8b98a9" transform="rotate(-90 70 350)">niveau</text>
+
+  <!-- graduations -->
+  <text x="140" y="575" text-anchor="middle" font-size="22" fill="#8b98a9">-8 sem.</text>
+  <text x="400" y="575" text-anchor="middle" font-size="22" fill="#8b98a9">-4 sem.</text>
+  <text x="650" y="575" text-anchor="middle" font-size="22" fill="#8b98a9">-2 sem.</text>
+  <text x="890" y="575" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffb454">COURSE</text>
+  <line x1="900" y1="150" x2="900" y2="540" stroke="#ffb454" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="515" y="612" text-anchor="middle" font-size="22" fill="#8b98a9">temps</text>
+
+  <!-- forme : bleu, monte lentement puis quasi plat -->
+  <path d="M120,470 C300,420 480,330 650,290 C740,282 820,286 900,292" fill="none" stroke="#7fc4ff" stroke-width="6"/>
+  <!-- fatigue : rouge, en dents de scie haute puis chute rapide -->
+  <path d="M120,420 L170,380 L200,410 L250,365 L280,400 L330,355 L360,392 L410,345 L440,385 L490,340 L520,378 L570,335 L600,372 L650,330 C700,380 740,450 790,490 C830,510 870,515 900,518" fill="none" stroke="#ff8f8f" stroke-width="5"/>
+  <!-- performance : vert -->
+  <path d="M120,500 C300,495 500,480 650,470 C720,420 800,330 900,300" fill="none" stroke="#3fb27f" stroke-width="6" stroke-dasharray="14 8"/>
+  <circle cx="900" cy="300" r="10" fill="#3fb27f"/>
+
+  <!-- légende -->
+  <rect x="30" y="650" width="940" height="80" rx="14" fill="#18202b" stroke="#2b3a50" stroke-width="2"/>
+  <line x1="60" y1="690" x2="110" y2="690" stroke="#7fc4ff" stroke-width="6"/>
+  <text x="120" y="698" font-size="22" fill="#e8eef5">Forme : part lentement</text>
+  <line x1="390" y1="690" x2="440" y2="690" stroke="#ff8f8f" stroke-width="5"/>
+  <text x="450" y="698" font-size="22" fill="#e8eef5">Fatigue : part vite</text>
+  <line x1="680" y1="690" x2="730" y2="690" stroke="#3fb27f" stroke-width="6" stroke-dasharray="14 8"/>
+  <text x="740" y="698" font-size="22" fill="#e8eef5">Performance</text>
+
+  <text x="500" y="775" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffb454">Performance = forme - fatigue : on enlève la fatigue, la forme reste</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 880" font-family="DejaVu Sans, sans-serif">
+  <rect x="0" y="0" width="1000" height="880" fill="#0f141b"/>
+  <text x="500" y="58" text-anchor="middle" font-size="36" font-weight="bold" fill="#e8eef5">Tes 2 dernières semaines</text>
+  <text x="500" y="96" text-anchor="middle" font-size="22" fill="#8b98a9">Galinette, dimanche 31/01/2027</text>
+
+  <!-- graphe en barres -->
+  <rect x="30" y="120" width="940" height="400" rx="16" fill="#18202b" stroke="#2b3a50" stroke-width="2"/>
+  <text x="60" y="160" font-size="22" fill="#8b98a9">Volume de course (100 % = une semaine pleine)</text>
+  <line x1="60" y1="420" x2="940" y2="420" stroke="#8b98a9" stroke-width="3"/>
+
+  <!-- barre 1 -->
+  <rect x="100" y="190" width="200" height="230" rx="8" fill="#7fc4ff"/>
+  <text x="200" y="235" text-anchor="middle" font-size="30" font-weight="bold" fill="#0f141b">100 %</text>
+  <text x="200" y="452" text-anchor="middle" font-size="22" font-weight="bold" fill="#e8eef5">Semaine pleine</text>
+  <text x="200" y="480" text-anchor="middle" font-size="22" fill="#8b98a9">jusqu'au 17/01</text>
+
+  <!-- barre 2 -->
+  <rect x="400" y="248" width="200" height="172" rx="8" fill="#ffb454"/>
+  <text x="500" y="293" text-anchor="middle" font-size="30" font-weight="bold" fill="#0f141b">70-80 %</text>
+  <text x="500" y="452" text-anchor="middle" font-size="22" font-weight="bold" fill="#e8eef5">18 au 24/01</text>
+  <text x="500" y="480" text-anchor="middle" font-size="22" fill="#8b98a9">baisse douce</text>
+
+  <!-- barre 3 -->
+  <rect x="700" y="317" width="200" height="103" rx="8" fill="#3fb27f"/>
+  <text x="800" y="362" text-anchor="middle" font-size="30" font-weight="bold" fill="#0f141b">40-50 %</text>
+  <text x="800" y="452" text-anchor="middle" font-size="22" font-weight="bold" fill="#e8eef5">25 au 31/01</text>
+  <text x="800" y="480" text-anchor="middle" font-size="22" fill="#8b98a9">hors course</text>
+
+  <!-- cartes séances -->
+  <rect x="30" y="540" width="460" height="230" rx="16" fill="#18202b" stroke="#ffb454" stroke-width="2"/>
+  <text x="55" y="580" font-size="24" font-weight="bold" fill="#ffb454">Semaine du 18/01</text>
+  <text x="55" y="618" font-size="22" fill="#e8eef5">Mar 19 : seuil 3 x 12'</text>
+  <text x="55" y="652" font-size="22" fill="#e8eef5">Jeu 21 : dernier renfo lourd</text>
+  <text x="55" y="686" font-size="22" fill="#e8eef5">Sam 23 : 22 km dont</text>
+  <text x="55" y="716" font-size="22" fill="#e8eef5">3 x 15' allure course</text>
+  <text x="55" y="750" font-size="22" fill="#8b98a9">= dernière sortie longue</text>
+
+  <rect x="510" y="540" width="460" height="230" rx="16" fill="#18202b" stroke="#3fb27f" stroke-width="2"/>
+  <text x="535" y="580" font-size="24" font-weight="bold" fill="#3fb27f">Semaine du 25/01</text>
+  <text x="535" y="618" font-size="22" fill="#e8eef5">Lun 25 : 45' + 6 x 1' vif</text>
+  <text x="535" y="652" font-size="22" fill="#e8eef5">Mer 27 : 3 x 8' en côte</text>
+  <text x="535" y="686" font-size="22" fill="#e8eef5">Ven 29 : 30' + 4 accélérations</text>
+  <text x="535" y="720" font-size="22" fill="#e8eef5">Sam 30 : repos</text>
+  <text x="535" y="752" font-size="22" fill="#8b98a9">+ glucides en hausse 2 jours</text>
+
+  <text x="500" y="825" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffb454">Moins de kilomètres, mais chaque semaine garde</text>
+  <text x="500" y="858" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffb454">une séance vive à allure course</text>
+</svg>

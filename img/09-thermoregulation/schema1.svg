@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 860" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b98a9"/>
+    </marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffb454"/>
+    </marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7fc4ff"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="860" fill="#0f141b"/>
+  <text x="500" y="58" text-anchor="middle" font-size="36" font-weight="bold" fill="#e8eef5">Ton thermostat de course</text>
+
+  <!-- Radiateur -->
+  <rect x="30" y="90" width="450" height="200" rx="16" fill="#18202b" stroke="#2b3a50" stroke-width="2"/>
+  <text x="55" y="130" font-size="24" font-weight="bold" fill="#ffb454">1. Tes muscles = un radiateur</text>
+  <text x="55" y="168" font-size="22" fill="#e8eef5">Sur 100 d'énergie brûlée :</text>
+  <rect x="55" y="190" width="90" height="44" fill="#3fb27f"/>
+  <rect x="145" y="190" width="310" height="44" fill="#ffb454"/>
+  <text x="100" y="220" text-anchor="middle" font-size="22" font-weight="bold" fill="#0f141b">~22</text>
+  <text x="300" y="220" text-anchor="middle" font-size="22" font-weight="bold" fill="#0f141b">~78 = chaleur</text>
+  <text x="55" y="270" font-size="22" fill="#8b98a9">vert = mouvement utile</text>
+
+  <!-- Thermostat -->
+  <rect x="520" y="90" width="450" height="200" rx="16" fill="#18202b" stroke="#2b3a50" stroke-width="2"/>
+  <text x="545" y="130" font-size="24" font-weight="bold" fill="#e8eef5">2. Le thermostat (cerveau)</text>
+  <text x="545" y="172" font-size="22" fill="#e8eef5">Consigne : environ 37 °C</text>
+  <text x="545" y="210" font-size="22" fill="#8b98a9">Il écoute la température</text>
+  <text x="545" y="240" font-size="22" fill="#8b98a9">du sang et les capteurs</text>
+  <text x="545" y="270" font-size="22" fill="#8b98a9">de la peau</text>
+  <line x1="482" y1="190" x2="514" y2="190" stroke="#8b98a9" stroke-width="3" marker-end="url(#a)"/>
+
+  <!-- Branches -->
+  <path d="M745,292 L745,312 L258,312 L258,340" fill="none" stroke="#ffb454" stroke-width="3" marker-end="url(#ao)"/>
+  <path d="M745,292 L745,340" fill="none" stroke="#7fc4ff" stroke-width="3" marker-end="url(#ab)"/>
+
+  <!-- Trop chaud -->
+  <rect x="30" y="350" width="455" height="390" rx="16" fill="#18202b" stroke="#ffb454" stroke-width="2"/>
+  <text x="257" y="392" text-anchor="middle" font-size="28" font-weight="bold" fill="#ffb454">TROP CHAUD : évacuer</text>
+  <text x="55" y="440" font-size="23" font-weight="bold" fill="#e8eef5">a. Ouvrir les vannes</text>
+  <text x="55" y="470" font-size="22" fill="#8b98a9">Sang chaud vers la peau</text>
+  <text x="55" y="498" font-size="22" fill="#8b98a9">(vasodilatation)</text>
+  <text x="55" y="545" font-size="23" font-weight="bold" fill="#e8eef5">b. Transpirer</text>
+  <text x="55" y="575" font-size="22" fill="#8b98a9">C'est l'évaporation qui</text>
+  <text x="55" y="603" font-size="22" fill="#8b98a9">refroidit : 1 L ≈ 580 kcal</text>
+  <rect x="50" y="630" width="415" height="90" rx="10" fill="#0f141b" stroke="#ff8f8f" stroke-width="2"/>
+  <text x="70" y="665" font-size="22" fill="#ff8f8f">Coût : moins de sang pour</text>
+  <text x="70" y="695" font-size="22" fill="#ff8f8f">les muscles, la FC monte</text>
+
+  <!-- Trop froid -->
+  <rect x="515" y="350" width="455" height="390" rx="16" fill="#18202b" stroke="#7fc4ff" stroke-width="2"/>
+  <text x="742" y="392" text-anchor="middle" font-size="28" font-weight="bold" fill="#7fc4ff">TROP FROID : garder</text>
+  <text x="540" y="440" font-size="23" font-weight="bold" fill="#e8eef5">a. Fermer les vannes</text>
+  <text x="540" y="470" font-size="22" fill="#8b98a9">Mains et pieds sacrifiés</text>
+  <text x="540" y="498" font-size="22" fill="#8b98a9">(vasoconstriction)</text>
+  <text x="540" y="545" font-size="23" font-weight="bold" fill="#e8eef5">b. Frissonner</text>
+  <text x="540" y="575" font-size="22" fill="#8b98a9">100 % chaleur, 0 % vitesse</text>
+  <text x="540" y="603" font-size="22" fill="#8b98a9">et ça brûle du glycogène</text>
+  <rect x="535" y="630" width="415" height="90" rx="10" fill="#0f141b" stroke="#ff8f8f" stroke-width="2"/>
+  <text x="555" y="665" font-size="22" fill="#ff8f8f">Piège : vêtement mouillé</text>
+  <text x="555" y="695" font-size="22" fill="#ff8f8f">+ vent = chaleur perdue vite</text>
+
+  <text x="500" y="800" text-anchor="middle" font-size="24" font-weight="bold" fill="#3fb27f">En course, le défi est presque toujours d'évacuer.</text>
+  <text x="500" y="835" text-anchor="middle" font-size="22" fill="#e8eef5">Au froid, garde ta « fourrure » sèche, comme la loutre.</text>
+</svg>

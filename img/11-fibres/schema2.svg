@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 860" font-family="DejaVu Sans, sans-serif">
+<rect width="1000" height="860" fill="#0f141b"/>
+<text x="500" y="62" font-size="36" font-weight="bold" fill="#e8eef5" text-anchor="middle">Qui travaille selon l'intensité ?</text>
+<text x="500" y="102" font-size="22" fill="#8b98a9" text-anchor="middle">Principe de Henneman : on ajoute des fibres, on n'en remplace pas</text>
+<rect x="150" y="150" width="800" height="440" fill="#18202b" stroke="#2b3a50" stroke-width="2"/>
+<line x1="310" y1="150" x2="310" y2="590" stroke="#2b3a50" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="470" y1="150" x2="470" y2="590" stroke="#2b3a50" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="630" y1="150" x2="630" y2="590" stroke="#2b3a50" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="790" y1="150" x2="790" y2="590" stroke="#2b3a50" stroke-width="1.5" stroke-dasharray="6 6"/>
+<polygon points="150,590 150,502 230,502 390,414 550,304 710,203 870,150 950,150 950,590" fill="#ffb454" fill-opacity="0.9"/>
+<polygon points="150,590 150,502 230,502 390,414 550,313 710,260 870,247 950,247 950,590" fill="#7fc4ff" fill-opacity="0.9"/>
+<polygon points="150,590 150,502 230,502 390,423 550,392 710,392 870,392 950,392 950,590" fill="#3fb27f" fill-opacity="0.9"/>
+<text x="138" y="598" font-size="22" fill="#8b98a9" text-anchor="end">0</text>
+<text x="138" y="378" font-size="22" fill="#8b98a9" text-anchor="end">50 %</text>
+<text x="138" y="158" font-size="22" fill="#8b98a9" text-anchor="end">100 %</text>
+<text transform="translate(40 370) rotate(-90)" font-size="22" fill="#e8eef5" text-anchor="middle">Part des fibres au travail</text>
+<text x="230" y="626" font-size="22" fill="#e8eef5" text-anchor="middle">Marche</text>
+<text x="390" y="626" font-size="22" fill="#e8eef5" text-anchor="middle">Footing</text>
+<text x="390" y="654" font-size="22" fill="#e8eef5" text-anchor="middle">facile</text>
+<text x="550" y="626" font-size="22" fill="#e8eef5" text-anchor="middle">Seuil</text>
+<text x="710" y="626" font-size="22" fill="#e8eef5" text-anchor="middle">Côte</text>
+<text x="710" y="654" font-size="22" fill="#e8eef5" text-anchor="middle">raide</text>
+<text x="870" y="626" font-size="22" fill="#e8eef5" text-anchor="middle">Force lourde</text>
+<text x="870" y="654" font-size="22" fill="#e8eef5" text-anchor="middle">ou sprint</text>
+<path d="M150 676 L940 676" stroke="#8b98a9" stroke-width="3"/><path d="M930 668 L946 676 L930 684 Z" fill="#8b98a9"/>
+<text x="150" y="706" font-size="22" fill="#8b98a9">Force demandée croissante</text>
+<text x="20" y="752" font-size="22" font-weight="bold" fill="#ffb454">Chez toi</text>
+<text x="390" y="752" font-size="22" fill="#ffb454" text-anchor="middle">SL 21/11</text>
+<text x="550" y="752" font-size="22" fill="#ffb454" text-anchor="middle">Trail 06/12</text>
+<text x="710" y="752" font-size="22" fill="#ffb454" text-anchor="middle">Club 02/12</text>
+<text x="870" y="752" font-size="22" fill="#ffb454" text-anchor="middle">Renfo 4×5</text>
+<rect x="170" y="180" width="26" height="26" rx="4" fill="#3fb27f"/><text x="208" y="201" font-size="22" fill="#e8eef5">Type I : diesel</text>
+<rect x="170" y="218" width="26" height="26" rx="4" fill="#7fc4ff"/><text x="208" y="239" font-size="22" fill="#e8eef5">Type IIa : hybride</text>
+<rect x="170" y="256" width="26" height="26" rx="4" fill="#ffb454"/><text x="208" y="277" font-size="22" fill="#e8eef5">Type IIx : turbo</text>
+<text x="500" y="802" font-size="24" font-weight="bold" fill="#e8eef5" text-anchor="middle">Seule une grosse force allume les fibres turbo :</text>
+<text x="500" y="836" font-size="24" font-weight="bold" fill="#ffb454" text-anchor="middle">le footing, même long, ne les entraîne presque pas.</text>
+</svg>

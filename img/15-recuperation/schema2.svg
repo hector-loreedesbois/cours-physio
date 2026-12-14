@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 880" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b98a9"/>
+    </marker>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#3fb27f"/>
+      <stop offset="0.5" stop-color="#ffb454"/>
+      <stop offset="1" stop-color="#ff8f8f"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1000" height="880" fill="#0f141b"/>
+  <text x="500" y="58" text-anchor="middle" font-size="36" font-weight="bold" fill="#e8eef5">Fatigue utile ou fatigue perdue ?</text>
+
+  <!-- échelle -->
+  <rect x="40" y="90" width="920" height="16" rx="8" fill="url(#g)"/>
+  <text x="40" y="138" font-size="22" fill="#8b98a9">quelques jours</text>
+  <text x="500" y="138" text-anchor="middle" font-size="22" fill="#8b98a9">des semaines</text>
+  <text x="960" y="138" text-anchor="end" font-size="22" fill="#8b98a9">des mois</text>
+
+  <!-- 3 cartes -->
+  <rect x="40" y="160" width="290" height="250" rx="14" fill="#18202b" stroke="#3fb27f" stroke-width="3"/>
+  <text x="185" y="200" text-anchor="middle" font-size="24" font-weight="bold" fill="#3fb27f">Surmenage</text>
+  <text x="185" y="230" text-anchor="middle" font-size="24" font-weight="bold" fill="#3fb27f">fonctionnel</text>
+  <text x="185" y="275" text-anchor="middle" font-size="22" fill="#e8eef5">baisse quelques</text>
+  <text x="185" y="303" text-anchor="middle" font-size="22" fill="#e8eef5">jours, puis rebond</text>
+  <text x="185" y="331" text-anchor="middle" font-size="22" fill="#e8eef5">plus haut</text>
+  <text x="185" y="385" text-anchor="middle" font-size="24" font-weight="bold" fill="#3fb27f">= progrès</text>
+
+  <rect x="355" y="160" width="290" height="250" rx="14" fill="#18202b" stroke="#ffb454" stroke-width="3"/>
+  <text x="500" y="200" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffb454">Surmenage</text>
+  <text x="500" y="230" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffb454">non fonctionnel</text>
+  <text x="500" y="275" text-anchor="middle" font-size="22" fill="#e8eef5">performance en</text>
+  <text x="500" y="303" text-anchor="middle" font-size="22" fill="#e8eef5">baisse 2 semaines</text>
+  <text x="500" y="331" text-anchor="middle" font-size="22" fill="#e8eef5">et plus</text>
+  <text x="500" y="385" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffb454">= temps perdu</text>
+
+  <rect x="670" y="160" width="290" height="250" rx="14" fill="#18202b" stroke="#ff8f8f" stroke-width="3"/>
+  <text x="815" y="200" text-anchor="middle" font-size="24" font-weight="bold" fill="#ff8f8f">Surentraînement</text>
+  <text x="815" y="275" text-anchor="middle" font-size="22" fill="#e8eef5">performance en</text>
+  <text x="815" y="303" text-anchor="middle" font-size="22" fill="#e8eef5">baisse des mois,</text>
+  <text x="815" y="331" text-anchor="middle" font-size="22" fill="#e8eef5">humeur, sommeil</text>
+  <text x="815" y="385" text-anchor="middle" font-size="24" font-weight="bold" fill="#ff8f8f">= saison perdue</text>
+
+  <!-- tableau de bord -->
+  <text x="500" y="470" text-anchor="middle" font-size="28" font-weight="bold" fill="#e8eef5">Ton tableau de bord du matin (sans montre la nuit)</text>
+
+  <rect x="40" y="495" width="290" height="140" rx="14" fill="#18202b" stroke="#2b3a50" stroke-width="2"/>
+  <text x="185" y="535" text-anchor="middle" font-size="24" font-weight="bold" fill="#7fc4ff">FC repos de jour</text>
+  <text x="185" y="575" text-anchor="middle" font-size="22" fill="#e8eef5">plus de 5 bpm au-dessus</text>
+  <text x="185" y="603" text-anchor="middle" font-size="22" fill="#e8eef5">de ta moyenne, 3 jours</text>
+
+  <rect x="355" y="495" width="290" height="140" rx="14" fill="#18202b" stroke="#2b3a50" stroke-width="2"/>
+  <text x="500" y="535" text-anchor="middle" font-size="24" font-weight="bold" fill="#7fc4ff">Readiness Garmin</text>
+  <text x="500" y="575" text-anchor="middle" font-size="22" fill="#e8eef5">bas plusieurs jours</text>
+  <text x="500" y="603" text-anchor="middle" font-size="22" fill="#e8eef5">de suite</text>
+
+  <rect x="670" y="495" width="290" height="140" rx="14" fill="#18202b" stroke="#2b3a50" stroke-width="2"/>
+  <text x="815" y="535" text-anchor="middle" font-size="24" font-weight="bold" fill="#7fc4ff">Ton ressenti</text>
+  <text x="815" y="575" text-anchor="middle" font-size="22" fill="#e8eef5">jambes lourdes,</text>
+  <text x="815" y="603" text-anchor="middle" font-size="22" fill="#e8eef5">envie en berne</text>
+
+  <line x1="500" y1="642" x2="500" y2="672" stroke="#8b98a9" stroke-width="3" marker-end="url(#ah)"/>
+
+  <!-- décisions -->
+  <rect x="40" y="680" width="290" height="110" rx="14" fill="#18202b" stroke="#3fb27f" stroke-width="3"/>
+  <text x="185" y="720" text-anchor="middle" font-size="24" font-weight="bold" fill="#3fb27f">0 signal</text>
+  <text x="185" y="758" text-anchor="middle" font-size="22" fill="#e8eef5">plan prévu, à fond</text>
+
+  <rect x="355" y="680" width="290" height="110" rx="14" fill="#18202b" stroke="#ffb454" stroke-width="3"/>
+  <text x="500" y="720" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffb454">1 signal</text>
+  <text x="500" y="758" text-anchor="middle" font-size="22" fill="#e8eef5">plan prévu, vigilant</text>
+
+  <rect x="670" y="680" width="290" height="110" rx="14" fill="#18202b" stroke="#ff8f8f" stroke-width="3"/>
+  <text x="815" y="720" text-anchor="middle" font-size="24" font-weight="bold" fill="#ff8f8f">2 ou 3 signaux</text>
+  <text x="815" y="752" text-anchor="middle" font-size="22" fill="#e8eef5">qualité remplacée par</text>
+  <text x="815" y="778" text-anchor="middle" font-size="22" fill="#e8eef5">endurance ou force</text>
+
+  <text x="500" y="845" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffb454">On lit une tendance, jamais un chiffre isolé.</text>
+</svg>

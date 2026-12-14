@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 840" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b98a9"/>
+    </marker>
+    <marker id="ahw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e8eef5"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="840" fill="#0f141b"/>
+  <text x="500" y="58" text-anchor="middle" font-size="36" font-weight="bold" fill="#e8eef5">La surcompensation</text>
+  <text x="500" y="96" text-anchor="middle" font-size="22" fill="#8b98a9">Ce qui arrive à ta forme après une séance dure</text>
+
+  <!-- carte graphe -->
+  <rect x="30" y="120" width="940" height="430" rx="16" fill="#18202b" stroke="#2b3a50" stroke-width="2"/>
+  <!-- axes -->
+  <line x1="110" y1="510" x2="930" y2="510" stroke="#8b98a9" stroke-width="2" marker-end="url(#ah)"/>
+  <line x1="110" y1="510" x2="110" y2="150" stroke="#8b98a9" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="920" y="540" text-anchor="end" font-size="22" fill="#8b98a9">temps (heures, jours)</text>
+  <text x="80" y="330" text-anchor="middle" font-size="22" fill="#8b98a9" transform="rotate(-90 80 330)">ta forme</text>
+
+  <!-- niveau de départ -->
+  <line x1="110" y1="330" x2="920" y2="330" stroke="#8b98a9" stroke-width="2" stroke-dasharray="8 8"/>
+  <text x="915" y="364" text-anchor="end" font-size="22" fill="#8b98a9">niveau de départ</text>
+
+  <!-- séance -->
+  <rect x="170" y="150" width="70" height="360" fill="#ffb454" opacity="0.18"/>
+  <text x="205" y="180" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffb454">1</text>
+  <text x="205" y="206" text-anchor="middle" font-size="22" fill="#ffb454">séance</text>
+
+  <!-- courbe -->
+  <path d="M110,330 L170,330 C200,330 215,440 260,450 C320,462 380,400 430,330 C480,262 540,215 600,215 C680,215 760,290 830,322 L920,330"
+        fill="none" stroke="#7fc4ff" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- annotations -->
+  <text x="300" y="492" text-anchor="middle" font-size="22" font-weight="bold" fill="#ff8f8f">2  fatigue</text>
+  <text x="440" y="400" font-size="22" font-weight="bold" fill="#e8eef5">3  réparation</text>
+  <text x="600" y="198" text-anchor="middle" font-size="22" font-weight="bold" fill="#3fb27f">4  surcompensation</text>
+  <!-- fenêtre idéale -->
+  <rect x="545" y="225" width="110" height="105" fill="#3fb27f" opacity="0.18"/>
+  <text x="600" y="266" text-anchor="middle" font-size="22" fill="#3fb27f">séance</text>
+  <text x="600" y="292" text-anchor="middle" font-size="22" fill="#3fb27f">suivante</text>
+  <text x="600" y="318" text-anchor="middle" font-size="22" fill="#3fb27f">ici</text>
+  <!-- disparition -->
+  <text x="875" y="220" text-anchor="middle" font-size="22" fill="#8b98a9">5  le gain</text>
+  <text x="875" y="246" text-anchor="middle" font-size="22" fill="#8b98a9">s'efface</text>
+
+  <!-- trois cartes -->
+  <rect x="30" y="580" width="300" height="160" rx="14" fill="#18202b" stroke="#ff8f8f" stroke-width="2"/>
+  <text x="180" y="620" text-anchor="middle" font-size="24" font-weight="bold" fill="#ff8f8f">Trop tôt</text>
+  <text x="180" y="660" text-anchor="middle" font-size="22" fill="#e8eef5">nouvelle charge</text>
+  <text x="180" y="688" text-anchor="middle" font-size="22" fill="#e8eef5">dans le creux :</text>
+  <text x="180" y="716" text-anchor="middle" font-size="22" fill="#e8eef5">la forme s'enfonce</text>
+
+  <rect x="350" y="580" width="300" height="160" rx="14" fill="#18202b" stroke="#3fb27f" stroke-width="2"/>
+  <text x="500" y="620" text-anchor="middle" font-size="24" font-weight="bold" fill="#3fb27f">Au bon moment</text>
+  <text x="500" y="660" text-anchor="middle" font-size="22" fill="#e8eef5">chaque séance part</text>
+  <text x="500" y="688" text-anchor="middle" font-size="22" fill="#e8eef5">d'un peu plus haut :</text>
+  <text x="500" y="716" text-anchor="middle" font-size="22" fill="#e8eef5">la forme monte</text>
+
+  <rect x="670" y="580" width="300" height="160" rx="14" fill="#18202b" stroke="#8b98a9" stroke-width="2"/>
+  <text x="820" y="620" text-anchor="middle" font-size="24" font-weight="bold" fill="#8b98a9">Trop tard</text>
+  <text x="820" y="660" text-anchor="middle" font-size="22" fill="#e8eef5">le surplus a fondu :</text>
+  <text x="820" y="688" text-anchor="middle" font-size="22" fill="#e8eef5">tu repars du même</text>
+  <text x="820" y="716" text-anchor="middle" font-size="22" fill="#e8eef5">niveau, sans gain</text>
+
+  <text x="500" y="790" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffb454">La séance donne le signal. Le progrès se construit</text>
+  <text x="500" y="822" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffb454">pendant la récupération, surtout la nuit.</text>
+</svg>
